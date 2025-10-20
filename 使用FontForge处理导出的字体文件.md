@@ -8,3 +8,4 @@
 ## 处理方法
 1. 使用FontForge打开该文件
 2. 对所有字符执行“去除重叠”，“简化”两个步骤
+3. 导出新字体（建议导出为OpenType Layout, TrueType Outline格式）
