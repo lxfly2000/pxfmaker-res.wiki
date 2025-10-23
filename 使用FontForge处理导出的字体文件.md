@@ -2,10 +2,19 @@
 * 可以删除的相邻矩形的边界；
 * 可以删除的同一条直线上的点。
 
-同时若导出的字体文件较大，那么该字体很有可能无法被Windows系统正确识别。
+同时若导出的字体字符数较多，你可能需要将字体分段导出然后再合并成一个完整的文件。
 
 以上两种情况均需要使用[FontForge](https://fontforge.org)做进一步处理。
 ## 处理方法
-1. 使用FontForge打开该文件
+1. 使用FontForge打开字体文件，若是分段的字体文件，需要在已有的FontForge窗口中打开其他字体文件，否则无法跨文件复制字符
+   1. 将多个字体中的字符复制到同一个字体中
+
+      <img width="218" alt="打开" src="https://github.com/user-attachments/assets/dadf0eb2-6e81-4cd0-958f-20734da79f4d" /><br/>
+      <img width="651" alt="复制并粘贴字符" src="https://github.com/user-attachments/assets/77c81971-e9f4-4783-adc5-6bbf73795882" />
 2. 对所有字符执行“去除重叠”，“简化”两个步骤
-3. 导出新字体（建议导出为OpenType Layout, TrueType Outline格式）
+
+   <img width="500" alt="去除重叠，简化" src="https://github.com/user-attachments/assets/3cfbaf73-5e1d-4820-bb41-0c8a7406bfa8" />
+3. 导出新字体（建议导出为TrueType格式）
+
+   <img width="213" alt="生成" src="https://github.com/user-attachments/assets/00934cea-2d44-4481-a5e2-5abd69aefa73" /><br/>
+   在生成字体对话框中点击“Generate”，无视所有警告即可。
