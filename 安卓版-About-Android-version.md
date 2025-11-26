@@ -1,3 +1,0 @@
-本程序的安卓版本为免费版本，现在正在测试阶段。根据Google Play的最新规定，App需要经过12人14天的测试后才能正式公开，若您有兴趣参与测试可留下您的谷歌账号邮箱获取测试资格。
-
-The Android version of this app is free, it is now in the testing phase. According to the latest requirements of Google Play, app must have been tested by 12 users for 14 days before publicly released. If you are interested in testing you can leave e-mail of your Google account to obtain test eligibility.
